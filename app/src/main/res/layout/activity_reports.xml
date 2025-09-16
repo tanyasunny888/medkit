@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/mint_50"
+    android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_margin="12dp"
+        android:background="@drawable/bg_glass"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tabStocks"
+            android:text="Запасы"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:layout_width="0dp" android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/tabToBuy"
+            android:text="К закупке"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:layout_width="0dp" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/empty"
+        android:text="Нет данных для отчёта"
+        android:layout_margin="16dp"
+        android:visibility="gone"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/list"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="8dp"/>
+</LinearLayout>

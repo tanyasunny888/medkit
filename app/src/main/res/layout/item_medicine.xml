@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_glass"
+    android:layout_margin="8dp"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Индикатор статуса -->
+    <View
+        android:id="@+id/statusDot"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/shape_rounded_square"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/name"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/on_glass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/sub"
+            android:textSize="13sp"
+            android:textColor="@color/on_glass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Количество (редактируемое по нажатию) -->
+    <TextView
+        android:id="@+id/qty"
+        android:text="0"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginEnd="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Всегда должно быть (галочка) -->
+    <CheckBox
+        android:id="@+id/always"
+        android:layout_marginEnd="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Рецептурный: ! = красный, иначе зелёная галочка -->
+    <TextView
+        android:id="@+id/rx"
+        android:text="✓"
+        android:textSize="18sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

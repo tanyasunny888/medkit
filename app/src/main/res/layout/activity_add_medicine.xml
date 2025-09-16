@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/mint_50"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/container"
+        android:background="@drawable/bg_glass"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_margin="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText android:id="@+id/name" android:hint="Название (с дозировкой)"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/country" android:hint="Страна производителя"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/quantity" android:hint="Количество"
+            android:inputType="number" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Spinner android:id="@+id/unit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/expiry" android:hint="Срок годности (DD.MM.YYYY)"
+            android:focusable="true" android:clickable="true"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <CheckBox android:id="@+id/alwaysRequired" android:text="Всегда должно быть"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <CheckBox android:id="@+id/prescription" android:text="Рецептурный"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/indication" android:hint="Краткая справка (показания)"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/sourceUrl" android:hint="Ссылка на источник"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/barcode" android:hint="Штрих-код/QR"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <Button android:id="@+id/btnScanBarcode" android:text="Сканировать штрих-код"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Space android:layout_width="8dp" android:layout_height="1dp"/>
+            <Button android:id="@+id/btnTakePhoto" android:text="Сделать фото"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Space android:layout_width="8dp" android:layout_height="1dp"/>
+            <Button android:id="@+id/btnPickFromGallery" android:text="Из галереи"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <ProgressBar android:id="@+id/progress"
+            android:visibility="gone"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/btnCancel" android:text="Отмена"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Space android:layout_width="8dp" android:layout_height="1dp"/>
+            <Button android:id="@+id/btnSave" android:text="Сохранить"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

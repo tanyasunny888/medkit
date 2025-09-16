@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mint_50">#E6FFF7</color>
+    <color name="mint_200">#A4F2DA</color>
+    <color name="mint_400">#55D7B3</color>
+    <color name="teal_600">#139F8A</color>
+    <color name="sea_600">#2AA7B5</color>
+    <color name="glass_bg">#B3FFFFFF</color> <!-- белый с ~70% прозрачностью -->
+    <color name="expired_red">#E53935</color>
+    <color name="near_orange">#FB8C00</color>
+    <color name="ok_green">#43A047</color>
+    <color name="zero_gray">#9E9E9E</color>
+    <color name="on_glass">#083B3B</color>
+</resources>
